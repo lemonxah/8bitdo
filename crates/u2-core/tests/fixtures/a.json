@@ -1,0 +1,483 @@
+{
+  "crc_value": 3353934315,
+  "gamepad_mode": 3,
+  "cur_slot": 1,
+  "slots": [
+    {
+      "flag": "0x40c0bd74",
+      "name": "ઈ탲숺萱⃅섷ᶭ砬﹪䠠ᏺ捋銶�",
+      "rumble": {
+        "flag": "0x01bba6b3",
+        "left": 0.0312,
+        "right": 0.7
+      },
+      "sticks": {
+        "flag": "0x026c3739",
+        "left_start": 11,
+        "left_end": 186,
+        "right_start": 221,
+        "right_end": 47
+      },
+      "triggers": {
+        "flag": "0x97b69aa4",
+        "left_start": 55,
+        "left_end": 100,
+        "right_start": 248,
+        "right_end": 189
+      },
+      "xinput_rumble": {
+        "flag": "0xfec88236",
+        "left_start": 121,
+        "left_end": 77,
+        "right_start": 189,
+        "right_end": 82
+      },
+      "special": {
+        "flag": "0x8c3bd68a",
+        "features": [
+          "swap_sticks",
+          "trigger_rumble",
+          "0x00000040"
+        ]
+      },
+      "mapping": {
+        "flag": "0x0b4617da",
+        "A": "0x302c8761",
+        "B": "0x2f90ebec",
+        "X": "0xa321b740",
+        "Y": "0xbb462a13",
+        "LB": "0xa3127626",
+        "RB": "0xa7b79771",
+        "LT": "0xdeb23a21",
+        "RT": "0xc7825051",
+        "L3": "0x3321dc4c",
+        "R3": "0x5a962a71",
+        "Select": "0x1a3765ac",
+        "Start": "0xa7575a1d",
+        "Star": "0x38f57c97",
+        "Home": "0x7343462a",
+        "Up": "0x59d06fa7",
+        "Down": "0x1fe14556",
+        "Left": "0xdfd493e5",
+        "Right": "0x5fbbfabe",
+        "P1": "0x41f3889e",
+        "P2": "0x6f94ff8d",
+        "P3": "0xf3fa45c8",
+        "P4": "0x10c9953f"
+      },
+      "macros": {
+        "flag": "0x298de31b",
+        "total_cnt": 14,
+        "records": [
+          {
+            "name": "ẫ냄ꃹ击谞縝췥㱗ꢖ찻顑뚴᳌",
+            "gamepad_mode": 140,
+            "special_flag": 36,
+            "max_steps": 61822,
+            "offset": 37344,
+            "key_map": "0x22952021",
+            "cycles_num": 1060358748,
+            "interval_ms": 2784517725
+          },
+          {
+            "name": "祢숏늜㷻ᐰ芨㘵拹�㍂ິ䃇�",
+            "gamepad_mode": 194,
+            "special_flag": 240,
+            "max_steps": 16597,
+            "offset": 23845,
+            "key_map": "0x6c4c8d66",
+            "cycles_num": 750430720,
+            "interval_ms": 2580915028
+          },
+          {
+            "name": "䕰쀆㙎無克ﶓ옭⛄�鸖㐊맙ڄ",
+            "gamepad_mode": 189,
+            "special_flag": 21,
+            "max_steps": 8538,
+            "offset": 6905,
+            "key_map": "0x7f46a333",
+            "cycles_num": 716682681,
+            "interval_ms": 2407161979
+          },
+          {
+            "name": "㋖རହ킡䮉猝Ꞷ쉓꒛儊計ᚗ䢚樍䜕䎴",
+            "gamepad_mode": 139,
+            "special_flag": 227,
+            "max_steps": 45445,
+            "offset": 17818,
+            "key_map": "0x2ba375e3",
+            "cycles_num": 2945646724,
+            "interval_ms": 494395
+          }
+        ]
+      },
+      "sixaxis": {
+        "flag": "0x219c4d74",
+        "keys_map": "0x93fd0c26",
+        "trigger_mode": 246,
+        "sensitivity": 195,
+        "dead_compensate": 82,
+        "mapping_type": 231
+      },
+      "led_dynamic": {
+        "flag": "0x591fcef2",
+        "color": "#227832c8",
+        "bg_color": "#4550d47f"
+      },
+      "led_hotwheel": {
+        "flag": "0x53c7230a",
+        "color": "#b9407a6d",
+        "bg_color": "#92dafec",
+        "speed": 236
+      },
+      "led_single": {
+        "flag": "0xbece729b",
+        "colors": [
+          "#afc0d4a9",
+          "#1421398b",
+          "#5753216d",
+          "#7b400a0f",
+          "#cacb4d64",
+          "#9f1eb927",
+          "#9634dc29",
+          "#b244d98f",
+          "#971eed9e",
+          "#f52ac679",
+          "#2cf87e37",
+          "#2ceaca09",
+          "#70116d06",
+          "#b773ac2c",
+          "#489e6871",
+          "#2de080aa",
+          "#d08526bd",
+          "#ca48865d",
+          "#a455c6d",
+          "#da75730",
+          "#ee3608ab",
+          "#54a5b82",
+          "#b0ad8675",
+          "#89de97d9"
+        ]
+      }
+    },
+    {
+      "flag": "0x462b1662",
+      "name": "儱ꂶﵥ鹌뚑⑰끼ڗ꽰蠑�삘학쨻唍杒",
+      "rumble": {
+        "flag": "0x662a3de2",
+        "left": 1.0,
+        "right": -8.653508157285525e+23
+      },
+      "sticks": {
+        "flag": "0xc4a57566",
+        "left_start": 100,
+        "left_end": 3,
+        "right_start": 148,
+        "right_end": 151
+      },
+      "triggers": {
+        "flag": "0x94699fc1",
+        "left_start": 203,
+        "left_end": 196,
+        "right_start": 182,
+        "right_end": 185
+      },
+      "xinput_rumble": {
+        "flag": "0x09889e02",
+        "left_start": 241,
+        "left_end": 244,
+        "right_start": 194,
+        "right_end": 56
+      },
+      "special": {
+        "flag": "0x7db97dd2",
+        "features": [
+          "invert_LS_Y",
+          "invert_RS_X",
+          "invert_RS_Y",
+          "swap_sticks",
+          "trigger_rumble",
+          "0x777f6a60"
+        ]
+      },
+      "mapping": {
+        "flag": "0xb197be11",
+        "A": "0x07490ec0",
+        "B": "0x41e55e28",
+        "X": "0x14be37d9",
+        "Y": "0xa336b7bc",
+        "LB": "0x7856f434",
+        "RB": "0xbeb1baf4",
+        "LT": "0x4813bfdb",
+        "RT": "0x77101fa0",
+        "L3": "0xf3bbf7b8",
+        "R3": "0x88479a58",
+        "Select": "0x8593e10b",
+        "Start": "0xce9497e8",
+        "Star": "0xff2de4fe",
+        "Home": "0x3745aee0",
+        "Up": "0xf0b9e9b9",
+        "Down": "0x4a5868c4",
+        "Left": "0x6f9f2d11",
+        "Right": "0x6581cd4b",
+        "P1": "0xe212073b",
+        "P2": "0x0ea0a26c",
+        "P3": "0x9a410802",
+        "P4": "0x6d16059f"
+      },
+      "macros": {
+        "flag": "0x0766cdef",
+        "total_cnt": 0,
+        "records": [
+          {
+            "name": "",
+            "gamepad_mode": 246,
+            "special_flag": 170,
+            "max_steps": 63519,
+            "offset": 22645,
+            "key_map": "0x1f617652",
+            "cycles_num": 1077114306,
+            "interval_ms": 1292998276
+          },
+          {
+            "name": "먲蠺䈙㦱銳豆ὑ켄ೠ카Ჸ駒䒉",
+            "gamepad_mode": 219,
+            "special_flag": 35,
+            "max_steps": 29478,
+            "offset": 25256,
+            "key_map": "0x9d7896e4",
+            "cycles_num": 517049765,
+            "interval_ms": 282723328
+          },
+          {
+            "name": "扴㔨巢ﰦ྄錙댩誼鷭睻ἤ瓡鸘㫞蛐",
+            "gamepad_mode": 58,
+            "special_flag": 70,
+            "max_steps": 54944,
+            "offset": 64178,
+            "key_map": "0xaec825f8",
+            "cycles_num": 2648090306,
+            "interval_ms": 15069586
+          },
+          {
+            "name": "縥蜦᥆င㝮ﳤ险ⲓꆛ累蚕巎頎㴉烑",
+            "gamepad_mode": 110,
+            "special_flag": 74,
+            "max_steps": 12871,
+            "offset": 33882,
+            "key_map": "0x9cc37e5b",
+            "cycles_num": 1343149521,
+            "interval_ms": 1161291776
+          }
+        ]
+      },
+      "sixaxis": {
+        "flag": "0xf2dd6da1",
+        "keys_map": "0x4b02f7ba",
+        "trigger_mode": 132,
+        "sensitivity": 152,
+        "dead_compensate": 148,
+        "mapping_type": 78
+      },
+      "led_dynamic": {
+        "flag": "0x0e8c61e1",
+        "color": "#a9138fae",
+        "bg_color": "#bb8a8ff0"
+      },
+      "led_hotwheel": {
+        "flag": "0x0cd03c95",
+        "color": "#ef9fbced",
+        "bg_color": "#37348d72",
+        "speed": 113
+      },
+      "led_single": {
+        "flag": "0x68bf2d2b",
+        "colors": [
+          "#b615d979",
+          "#2300c27b",
+          "#6dd8c812",
+          "#afff2e41",
+          "#0c675a",
+          "#9966a6ed",
+          "#d4324a2a",
+          "#a0c90055",
+          "#ae509880",
+          "#2baa3c71",
+          "#bbecf4e7",
+          "#a1be3029",
+          "#29a89ea6",
+          "#74fd9ed3",
+          "#407bf990",
+          "#83bb3679",
+          "#72d56bcd",
+          "#b3fa106b",
+          "#7e617b65",
+          "#e4c28b76",
+          "#ff225271",
+          "#21783731",
+          "#1070bd98",
+          "#fd896aa7"
+        ]
+      }
+    },
+    {
+      "flag": "0x0fcd6b7e",
+      "name": "",
+      "rumble": {
+        "flag": "0xf12ee140",
+        "left": 3.703470020344092e+31,
+        "right": -1.1318547914499146e+22
+      },
+      "sticks": {
+        "flag": "0x72cea428",
+        "left_start": 151,
+        "left_end": 40,
+        "right_start": 214,
+        "right_end": 189
+      },
+      "triggers": {
+        "flag": "0x29fa64da",
+        "left_start": 137,
+        "left_end": 83,
+        "right_start": 35,
+        "right_end": 255
+      },
+      "xinput_rumble": {
+        "flag": "0x5a4be280",
+        "left_start": 204,
+        "left_end": 6,
+        "right_start": 132,
+        "right_end": 79
+      },
+      "special": {
+        "flag": "0x36febc64",
+        "features": [
+          "invert_LS_X",
+          "invert_RS_Y",
+          "swap_sticks",
+          "trigger_rumble",
+          "0x572b4620"
+        ]
+      },
+      "mapping": {
+        "flag": "0xd42fa2a8",
+        "A": "0x67310078",
+        "B": "0xd939d7f6",
+        "X": "0xb14a264b",
+        "Y": "0xd18119df",
+        "LB": "0x20910e65",
+        "RB": "0x7352a1f9",
+        "LT": "0x869ecb1c",
+        "RT": "0xcf0b8d9d",
+        "L3": "0x39606c6a",
+        "R3": "0x7aa14ffd",
+        "Select": "0xffb1de2a",
+        "Start": "0x5446baed",
+        "Star": "0xac7131f0",
+        "Home": "0xd9717a52",
+        "Up": "0x8841ac66",
+        "Down": "0x48a5e324",
+        "Left": "0xa10acb79",
+        "Right": "0x3c9eb6cc",
+        "P1": "0xd2e4c53c",
+        "P2": "0x66adf905",
+        "P3": "0xbea30708",
+        "P4": "0x3a5934f7"
+      },
+      "macros": {
+        "flag": "0xdd3de7b5",
+        "total_cnt": 141,
+        "records": [
+          {
+            "name": "酞펦ῖꬕ͇蛰욉ꊣ钯࡬又驟⺟頕",
+            "gamepad_mode": 84,
+            "special_flag": 240,
+            "max_steps": 17797,
+            "offset": 56291,
+            "key_map": "0x159ba1d3",
+            "cycles_num": 1389848207,
+            "interval_ms": 761932014
+          },
+          {
+            "name": "",
+            "gamepad_mode": 170,
+            "special_flag": 64,
+            "max_steps": 47939,
+            "offset": 21121,
+            "key_map": "0x1126efa4",
+            "cycles_num": 4232910515,
+            "interval_ms": 1388527711
+          },
+          {
+            "name": "둀늻ᖬ≨ꥒ䧅ﵲ촁꒷䴺㻛㕭ᑜ䛇増",
+            "gamepad_mode": 61,
+            "special_flag": 165,
+            "max_steps": 5379,
+            "offset": 17404,
+            "key_map": "0xd459e839",
+            "cycles_num": 3556215199,
+            "interval_ms": 4079071392
+          },
+          {
+            "name": "侶컑䘞⟠쵷첥帘䝋㎔Ⴝ≙묙罺炜땿",
+            "gamepad_mode": 86,
+            "special_flag": 193,
+            "max_steps": 45601,
+            "offset": 45913,
+            "key_map": "0x21d31b6f",
+            "cycles_num": 2974124144,
+            "interval_ms": 702464081
+          }
+        ]
+      },
+      "sixaxis": {
+        "flag": "0x77319495",
+        "keys_map": "0xd19e5e67",
+        "trigger_mode": 132,
+        "sensitivity": 63,
+        "dead_compensate": 40,
+        "mapping_type": 95
+      },
+      "led_dynamic": {
+        "flag": "0x980f175e",
+        "color": "#a5769660",
+        "bg_color": "#4e9e6d25"
+      },
+      "led_hotwheel": {
+        "flag": "0xdbdb6283",
+        "color": "#2e384ad9",
+        "bg_color": "#75484a7e",
+        "speed": 6
+      },
+      "led_single": {
+        "flag": "0x62932796",
+        "colors": [
+          "#fb6a2e20",
+          "#28d797c2",
+          "#793b5503",
+          "#3f9088d7",
+          "#50f0be3c",
+          "#4b5ecb0a",
+          "#1a191527",
+          "#1e88f6a5",
+          "#31ea3f7b",
+          "#f1f8a094",
+          "#e35c471c",
+          "#dc4d632b",
+          "#97442091",
+          "#8bcd754f",
+          "#d1a70c48",
+          "#bc15e315",
+          "#e88d8b8d",
+          "#908d7f9",
+          "#c0079a51",
+          "#c12aff01",
+          "#20b63fc6",
+          "#ad003690",
+          "#d523e547",
+          "#9560e270"
+        ]
+      }
+    }
+  ]
+}

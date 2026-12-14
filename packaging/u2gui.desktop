@@ -1,0 +1,28 @@
+[Desktop Entry]
+Type=Application
+Name=8BitDo Ultimate 2
+GenericName=Controller settings
+Comment=Configure the 8BitDo Ultimate 2 controller
+Exec=@BIN@/u2gui
+Icon=u2gui
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=8bitdo;controller;gamepad;ultimate;
+StartupWMClass=u2gui
+Actions=dynamic;hotwheel;custom;off;
+
+[Desktop Action dynamic]
+Name=Lights: Dynamic
+Exec=@BIN@/u2ctl theme dynamic
+
+[Desktop Action hotwheel]
+Name=Lights: Hot wheel
+Exec=@BIN@/u2ctl theme hotwheel
+
+[Desktop Action custom]
+Name=Lights: Custom colours
+Exec=@BIN@/u2ctl theme custom
+
+[Desktop Action off]
+Name=Lights: Off
+Exec=@BIN@/u2ctl theme off

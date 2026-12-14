@@ -1,0 +1,11 @@
+[package]
+name = "u2ctl"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+u2-core = { version = "0.1.0", path = "../u2-core" }

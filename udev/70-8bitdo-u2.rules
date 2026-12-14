@@ -1,0 +1,1 @@
+KERNEL=="hidraw*", ATTRS{idVendor}=="2dc8", TAG+="uaccess"
